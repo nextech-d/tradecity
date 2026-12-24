@@ -32,13 +32,6 @@
       ]
     }
   ],
-  "redirects": [
-    {
-      "source": "/((?!api|static|js|assets|smartcharts|favicon|manifest|service-worker|.*\\..*).*)",
-      "destination": "/maintenance.html",
-      "permanent": false
-    }
-  ],
   "rewrites": [
     {
       "source": "/((?!api|static|js|assets|smartcharts|favicon|manifest|service-worker|.*\\..*).*)",
